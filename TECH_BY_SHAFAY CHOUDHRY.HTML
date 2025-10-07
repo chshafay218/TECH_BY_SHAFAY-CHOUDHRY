@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECH_BY_SHAFAY CHOUDHRY</title>
+  <style>
+    /* --- Animated Gradient Background --- */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      background: linear-gradient(-45deg, #0072ff, #00c6ff, #005bea, #00b4d8);
+      background-size: 400% 400%;
+      animation: gradientMove 10s ease infinite;
+      overflow-x: hidden;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      text-shadow: 0 0 15px rgba(255,255,255,0.8);
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #f1f1f1;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 10px 0;
+      border-radius: 25px;
+      margin: 0 20px;
+      backdrop-filter: blur(10px);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffea00;
+    }
+
+    section {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .about, .services, .ecommerce, .contact {
+      max-width: 900px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.2);
+      backdrop-filter: blur(10px);
+      animation: fadeUp 1.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .ecommerce img {
+      width: 100%;
+      border-radius: 15px;
+      margin-top: 20px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.3);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: rgba(255,255,255,0.1);
+      border-top: 1px solid rgba(255,255,255,0.2);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TECH_BY_SHAFAY CHOUDHRY</h1>
+    <p>Where creativity, code, and caffeine bring websites to life ⚡</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#ecommerce">E-Commerce</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>I’m <strong>Shafay Rafiq Choudhry</strong> — the person behind TECH_BY_SHAFAY CHOUDHRY. I build stunning, responsive, and modern websites with creative designs and professional coding that make your ideas come alive.</p>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <p>We specialize in custom website development, portfolio sites, and e-commerce solutions that help your business grow online.</p>
+  </section>
+
+  <section id="ecommerce" class="ecommerce">
+    <h2>E-Commerce Website Building</h2>
+    <p>We design and develop professional online stores that are fast, secure, and easy to manage — perfect for showcasing your brand and boosting sales.</p>
+    <img src="https://cdn.pixabay.com/photo/2017/06/29/00/18/ecommerce-2452800_1280.jpg" alt="E-Commerce Website">
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <strong>techbyshafay@gmail.com</strong></p>
+    <p>Follow us on Instagram: <strong>@tech_by_shafay</strong></p>
+  </section>
+
+  <footer>
+    <p>© 2025 TECH_BY_SHAFAY CHOUDHRY | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
